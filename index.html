@@ -1,0 +1,104 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Authentication</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- BACKGROUND -->
+  <div class="bg"></div>
+
+  <!-- HOME PAGE -->
+  <section class="home-page" id="homePage">
+
+    <div class="glass-card">
+
+      <h1 align="center">User Authentication</h1>
+
+      <p>
+        Secure futuristic login authentication system
+        with beautiful cosmic UI.
+      </p>
+
+      <div class="buttons">
+        <button onclick="openRegister()">Register</button>
+        <button onclick="openLogin()">Login</button>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- REGISTER PAGE -->
+  <section class="form-page hidden" id="registerPage">
+
+    <div class="form-card">
+
+      <h2>Create Account</h2>
+
+      <input type="text" id="registerUsername" placeholder="Username">
+
+      <input type="email" id="registerEmail" placeholder="Email">
+
+      <input type="text" id="registerPhone" placeholder="Phone Number">
+
+      <input type="password" id="registerPassword" placeholder="Password">
+
+      <button onclick="register()">Register</button>
+
+      <span onclick="goHome()">← Back Home</span>
+
+    </div>
+
+  </section>
+
+  <!-- LOGIN PAGE -->
+  <section class="form-page hidden" id="loginPage">
+
+    <div class="form-card">
+
+      <h2>Welcome Back</h2>
+
+      <input type="text" id="loginInput"
+      placeholder="Username / Email / Phone">
+
+      <input type="password"
+      id="loginPassword"
+      placeholder="Password">
+
+      <button onclick="login()">Login</button>
+
+      <span onclick="goHome()">← Back Home</span>
+
+    </div>
+
+  </section>
+
+  <!-- DASHBOARD -->
+  <section class="dashboard hidden" id="dashboard">
+
+    <div class="dashboard-card">
+
+      <h1>Welcome To Galaxy ✨</h1>
+
+      <p>
+        You are successfully logged in.
+      </p>
+
+      <button onclick="logout()">Logout</button>
+
+    </div>
+
+  </section>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
